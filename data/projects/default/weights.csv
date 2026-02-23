@@ -1,0 +1,10 @@
+level,category_id,subcriterion_id,weight_value,profile_name
+category,1.00,,0.33,default
+category,2.00,,0.33,default
+category,3.00,,0.34,default
+subcriterion,1.00,1.10,0.5,default
+subcriterion,1.00,1.20,0.5,default
+subcriterion,2.00,2.10,0.5,default
+subcriterion,2.00,2.20,0.5,default
+subcriterion,3.00,3.10,0.5,default
+subcriterion,3.00,3.20,0.5,default

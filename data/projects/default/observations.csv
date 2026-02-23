@@ -1,0 +1,7 @@
+project_id,country,category_id,category_name,subcriterion_id,subcriterion_name,raw_value,unit,direction,source_urls,notes,updated_at
+default,,1.00,Market Size,1.10,Population,,million,1,,,2026-01-01T00:00:00
+default,,1.00,Market Size,1.20,GDP per Capita,,USD,1,,,2026-01-01T00:00:00
+default,,2.00,Commercial Fit,2.10,CAC,,USD,0,,,2026-01-01T00:00:00
+default,,2.00,Commercial Fit,2.20,Retention,,%,1,,,2026-01-01T00:00:00
+default,,3.00,Delivery Feasibility,3.10,Regulatory Complexity,,index,0,,,2026-01-01T00:00:00
+default,,3.00,Delivery Feasibility,3.20,Partner Availability,,index,1,,,2026-01-01T00:00:00
